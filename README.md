@@ -14,3 +14,5 @@ Web de cinco páginas sobre tres deportes de nieve: snowboard, esquí freestyle 
 - `credits.txt` — autores de las fotos
 
 La web va **solo en inglés**. Está hecha con HTML y CSS; el único JavaScript es el del menú hamburguesa.
+
+Web publicada: https://jaimelopera.github.io/XtremeSports-Webpage/
