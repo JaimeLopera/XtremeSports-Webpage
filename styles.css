@@ -1506,10 +1506,6 @@ tbody tr:hover {
         object-fit: cover;
         transition: transform 0.8s;
     }
-    .legend-photo[src*="shaun-white"],
-    .legend-photo[src*="eileen-gu"] {
-        object-position: 88% center;
-    }
     .legend-photo[src*="mcmorris"] {
         object-position: 68% center;
     }
