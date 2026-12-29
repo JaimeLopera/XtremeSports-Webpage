@@ -92,52 +92,62 @@
             </form>
         </section>
 
-        <section class="sheet plan" id="first-day">
-            <div class="plan-head">
+        <section class="plan" id="first-day">
+            <div class="plan-photo">
+                <img src="img/photos/sierra-nevada.jpg" alt="Ski lifts and white slopes in Sierra Nevada" loading="lazy">
+            </div>
+            <div class="plan-text">
                 <h2 class="section-heading">Your first day, hour by hour</h2>
                 <p class="section-intro">A plan for a beginner in snowboard or ski at Sierra Nevada.
                     Change the hours, but keep the order.</p>
-            </div>
-            <div class="plan-row">
                 <ol class="plan-steps">
                     <li class="plan-step">
-                        <h3 class="plan-name">The evening before</h3>
-                        <p class="plan-desc">Check the weather, the open slopes and the road. Book
-                            the lesson and the rental online, prepare two pairs of gloves and go to bed
-                            early.</p>
+                        <time class="plan-time" datetime="20:00">20:00</time>
+                        <div class="plan-info">
+                            <h3 class="plan-name">The evening before</h3>
+                            <p class="plan-desc">Check the weather, the open slopes and the road. Book
+                                the lesson and the rental online, prepare two pairs of gloves and go to bed
+                                early.</p>
+                        </div>
                     </li>
                     <li class="plan-step">
-                        <h3 class="plan-name">8:00, on the road</h3>
-                        <p class="plan-desc">Leave Granada early. The bus is a good option, because
-                            parking at the top is slow on weekends. Eat a real breakfast.</p>
+                        <time class="plan-time" datetime="08:00">8:00</time>
+                        <div class="plan-info">
+                            <h3 class="plan-name">On the road</h3>
+                            <p class="plan-desc">Leave Granada early. The bus is a good option, because
+                                parking at the top is slow on weekends. Eat a real breakfast.</p>
+                        </div>
                     </li>
                     <li class="plan-step">
-                        <h3 class="plan-name">9:30, boots on</h3>
-                        <p class="plan-desc">Try the boots with only one pair of socks. Your heel
-                            must not move when you bend your knees. If it hurts now, it will hurt more
-                            later.</p>
+                        <time class="plan-time" datetime="09:30">9:30</time>
+                        <div class="plan-info">
+                            <h3 class="plan-name">Boots on</h3>
+                            <p class="plan-desc">Try the boots with only one pair of socks. Your heel
+                                must not move when you bend your knees. If it hurts now, it will hurt more
+                                later.</p>
+                        </div>
                     </li>
                     <li class="plan-step">
-                        <h3 class="plan-name">10:00, lesson</h3>
-                        <p class="plan-desc">Two hours with a teacher save you two days of bad
-                            habits. Learn to stop before you learn to go fast.</p>
+                        <time class="plan-time" datetime="10:00">10:00</time>
+                        <div class="plan-info">
+                            <h3 class="plan-name">The lesson</h3>
+                            <p class="plan-desc">Two hours with a teacher save you two days of bad
+                                habits. Learn to stop before you learn to go fast.</p>
+                        </div>
                     </li>
                     <li class="plan-step">
-                        <h3 class="plan-name">13:00, stop</h3>
-                        <p class="plan-desc">Eat, drink water and put sun cream on again. Most
-                            accidents happen when people are tired, so finish before you feel empty.</p>
+                        <time class="plan-time" datetime="13:00">13:00</time>
+                        <div class="plan-info">
+                            <h3 class="plan-name">Time to stop</h3>
+                            <p class="plan-desc">Eat, drink water and put sun cream on again. Most
+                                accidents happen when people are tired, so finish before you feel empty.</p>
+                        </div>
                     </li>
                 </ol>
-                <figure class="figure">
-                    <div class="frame frame-tall">
-                        <img src="img/photos/sierra-nevada.jpg" alt="Ski lifts and white slopes in Sierra Nevada" loading="lazy">
-                    </div>
-                    <figcaption>Chairlifts and wide slopes in Sierra Nevada: this is your classroom.</figcaption>
-                </figure>
             </div>
         </section>
 
-        <section class="faq">
+        <section class="faq" id="questions">
             <div class="faq-head">
                 <h2 class="section-heading">Before you write to us</h2>
                 <p class="section-intro">The questions that we get every week.</p>
@@ -207,19 +217,30 @@
                 </ul>
             </div>
             <div class="footer-col">
+                <h3>The sports</h3>
+                <ul>
+                    <li><a href="sports.html#snowboard">Snowboard</a></li>
+                    <li><a href="sports.html#freestyle-ski">Freestyle ski</a></li>
+                    <li><a href="sports.html#ice-climbing">Ice climbing</a></li>
+                    <li><a href="sports.html#compare">Compare them</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
                 <h3>Your winter</h3>
                 <ul>
-                    <li><a href="sports.html#compare">Choose your sport</a></li>
                     <li><a href="sports.html#gear">Gear</a></li>
                     <li><a href="contact.html#first-day">Your first day</a></li>
+                    <li><a href="contact.html#questions">Questions</a></li>
                     <li><a href="contact.html">Contact</a></li>
                 </ul>
             </div>
         </div>
         <div class="footer-bottom">
-            <p>© 2026 Whiteout · Student project. Photos from Unsplash: they show the sports, not the
-                athletes named in the text.</p>
-            <a href="#content">Back to top <i class="fa-solid fa-arrow-up" aria-hidden="true"></i></a>
+            <p class="footer-copy">© 2026 Whiteout. Student project.</p>
+            <p class="footer-note">Photos from Unsplash: they show the sports, not the athletes named
+                in the text.</p>
+            <a class="footer-up" href="#content">Back to top
+                <i class="fa-solid fa-arrow-up" aria-hidden="true"></i></a>
         </div>
     </footer>
 
