@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ask about a sport, a competition or your first day on the mountain, and read our advice for beginners.">
+    <title>Contact | Whiteout</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="collapse.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+<body>
+    <a class="skip-link" href="#content">Skip to content</a>
+
+    <header>
+        <nav aria-label="Main navigation">
+            <a class="logo" href="index.html" aria-label="Whiteout, home page">whiteout</a>
+            <div class="main-nav">
+                <div class="collapse">
+                    <button class="nav-bar" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="main-menu">
+                        <span></span><span></span><span></span>
+                    </button>
+                </div>
+                <div class="menu-on" id="main-menu">
+                    <ul class="menu-on-nav">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="sports.html">Sports</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="hall-of-fame.html">Hall of Fame</a></li>
+                        <li><a href="contact.html" aria-current="page">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        <div id="progress" aria-hidden="true"></div>
+    </header>
+
+    <main id="content">
+        <section class="contact">
+            <img class="contact-photo" src="img/photos/pink-hills.jpg" alt="">
+            <div class="contact-text">
+                <h1>Say hi before you drop in</h1>
+                <p class="lead">Ask about a sport, a competition or where to start. The more you
+                    tell us about your level and your dates, the better we can help. We answer in one or
+                    two days.</p>
+                <ul class="contact-info">
+                    <li>
+                        <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                        <span><strong>Email</strong><a class="text-link" href="mailto:hello@whiteout.example">hello@whiteout.example</a></span>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                        <span><strong>Where</strong>Granada, Spain</span>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-clock" aria-hidden="true"></i>
+                        <span><strong>Hours</strong>Monday to Friday, 9:00 to 18:00</span>
+                    </li>
+                </ul>
+            </div>
+            <form class="contact-form" action="mailto:hello@whiteout.example" method="post" enctype="text/plain">
+                <p class="contact-note">All the fields are required.</p>
+                <label>
+                    Your name
+                    <input type="text" id="name" name="name" autocomplete="name" aria-describedby="name-error" placeholder="What's your name?" required>
+                    <span class="error" id="name-error">Write your name.</span>
+                </label>
+                <label>
+                    Your email
+                    <input type="email" id="email" name="email" autocomplete="email" aria-describedby="email-error" placeholder="name@example.com" required>
+                    <span class="error" id="email-error">Write an email like
+                        name@example.com.</span>
+                </label>
+                <label>
+                    What is it about?
+                    <select id="topic" name="topic" required aria-describedby="topic-error">
+                        <option value="">Choose an option</option>
+                        <option>Snowboard</option>
+                        <option>Freestyle ski</option>
+                        <option>Ice climbing</option>
+                        <option>Competitions</option>
+                    </select>
+                    <span class="error" id="topic-error">Choose an option.</span>
+                </label>
+                <label>
+                    Your message
+                    <textarea id="message" name="message" rows="5" aria-describedby="message-error" placeholder="Tell us what you need..." required></textarea>
+                    <span class="error" id="message-error">Write your message.</span>
+                </label>
+                <button class="btn btn-dark" type="submit">Send message
+                    <i class="fa-solid fa-paper-plane" aria-hidden="true"></i></button>
+            </form>
+        </section>
+
+        <section class="sheet plan" id="first-day">
+            <div class="plan-head">
+                <h2 class="section-heading">Your first day, hour by hour</h2>
+                <p class="section-intro">A plan for a beginner in snowboard or ski at Sierra Nevada.
+                    Change the hours, but keep the order.</p>
+            </div>
+            <div class="plan-row">
+                <ol class="plan-steps">
+                    <li class="plan-step">
+                        <h3 class="plan-name">The evening before</h3>
+                        <p class="plan-desc">Check the weather, the open slopes and the road. Book
+                            the lesson and the rental online, prepare two pairs of gloves and go to bed
+                            early.</p>
+                    </li>
+                    <li class="plan-step">
+                        <h3 class="plan-name">8:00, on the road</h3>
+                        <p class="plan-desc">Leave Granada early. The bus is a good option, because
+                            parking at the top is slow on weekends. Eat a real breakfast.</p>
+                    </li>
+                    <li class="plan-step">
+                        <h3 class="plan-name">9:30, boots on</h3>
+                        <p class="plan-desc">Try the boots with only one pair of socks. Your heel
+                            must not move when you bend your knees. If it hurts now, it will hurt more
+                            later.</p>
+                    </li>
+                    <li class="plan-step">
+                        <h3 class="plan-name">10:00, lesson</h3>
+                        <p class="plan-desc">Two hours with a teacher save you two days of bad
+                            habits. Learn to stop before you learn to go fast.</p>
+                    </li>
+                    <li class="plan-step">
+                        <h3 class="plan-name">13:00, stop</h3>
+                        <p class="plan-desc">Eat, drink water and put sun cream on again. Most
+                            accidents happen when people are tired, so finish before you feel empty.</p>
+                    </li>
+                </ol>
+                <figure class="figure">
+                    <div class="frame frame-tall">
+                        <img src="img/photos/sierra-nevada.jpg" alt="Ski lifts and white slopes in Sierra Nevada" loading="lazy">
+                    </div>
+                    <figcaption>Chairlifts and wide slopes in Sierra Nevada: this is your classroom.</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section class="faq">
+            <div class="faq-head">
+                <h2 class="section-heading">Before you write to us</h2>
+                <p class="section-intro">The questions that we get every week.</p>
+            </div>
+            <div class="faq-list">
+                <details open>
+                    <summary>Where can I start near
+                        Granada?<span class="faq-icon" aria-hidden="true"></span></summary>
+                    <p class="faq-answer">At Sierra Nevada. The beginner area of Borreguiles is
+                        wide, not very steep and has its own lifts. There is also a snow park for when
+                        you are ready. In summer, an indoor slope such as the one in Madrid keeps your
+                        legs awake.</p>
+                </details>
+                <details>
+                    <summary>Do I need
+                        lessons?<span class="faq-icon" aria-hidden="true"></span></summary>
+                    <p class="faq-answer">For snowboard and ski, two or three lessons save you many
+                        falls and some money. For ice climbing it is not a choice: always go with a
+                        qualified mountain guide until you can judge the ice yourself.</p>
+                </details>
+                <details>
+                    <summary>How much does a first day
+                        cost?<span class="faq-icon" aria-hidden="true"></span></summary>
+                    <p class="faq-answer">You pay for four things: the lift pass, the rental, the
+                        lesson and the transport. Prices change with the season, so look at the official
+                        website of the resort. Midweek days outside the holidays are usually cheaper and
+                        much quieter.</p>
+                </details>
+                <details>
+                    <summary>What should I
+                        wear?<span class="faq-icon" aria-hidden="true"></span></summary>
+                    <p class="faq-answer">Three layers: a thin one that dries fast, a warm one and a
+                        waterproof jacket. Add waterproof trousers, gloves, goggles and a helmet. Leave
+                        the jeans and the cotton hoodie at home, because they get wet and stay wet.</p>
+                </details>
+                <details>
+                    <summary>Am I too old to
+                        start?<span class="faq-icon" aria-hidden="true"></span></summary>
+                    <p class="faq-answer">No. You will learn a bit more slowly than a child of eight
+                        and you will be more careful, which is not a bad thing. Being able to walk for
+                        two hours without problems is a good base.</p>
+                </details>
+                <details>
+                    <summary>Is it
+                        dangerous?<span class="faq-icon" aria-hidden="true"></span></summary>
+                    <p class="faq-answer">All three have real risks. Check the weather and the
+                        avalanche forecast, stay on open slopes, wear a helmet and never go alone. If
+                        you see an accident in the mountains, call 112.</p>
+                </details>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <a class="logo" href="index.html" aria-label="Whiteout, home page">whiteout</a>
+                <p>Snowboard, freestyle ski and ice climbing, explained from Granada.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Explore</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="sports.html">Sports</a></li>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="hall-of-fame.html">Hall of Fame</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Your winter</h3>
+                <ul>
+                    <li><a href="sports.html#compare">Choose your sport</a></li>
+                    <li><a href="sports.html#gear">Gear</a></li>
+                    <li><a href="contact.html#first-day">Your first day</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Whiteout · Student project. Photos from Unsplash: they show the sports, not the
+                athletes named in the text.</p>
+            <a href="#content">Back to top <i class="fa-solid fa-arrow-up" aria-hidden="true"></i></a>
+        </div>
+    </footer>
+
+    <script src="js/collapse.js"></script>
+</body>
+</html>

@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="The main snowboard, freestyle ski and ice climbing competitions of 2027, how a season works and the athletes to follow.">
+    <title>Events | Whiteout</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="collapse.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+<body>
+    <a class="skip-link" href="#content">Skip to content</a>
+
+    <header>
+        <nav aria-label="Main navigation">
+            <a class="logo" href="index.html" aria-label="Whiteout, home page">whiteout</a>
+            <div class="main-nav">
+                <div class="collapse">
+                    <button class="nav-bar" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="main-menu">
+                        <span></span><span></span><span></span>
+                    </button>
+                </div>
+                <div class="menu-on" id="main-menu">
+                    <ul class="menu-on-nav">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="sports.html">Sports</a></li>
+                        <li><a href="events.html" aria-current="page">Events</a></li>
+                        <li><a href="hall-of-fame.html">Hall of Fame</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        <div id="progress" aria-hidden="true"></div>
+    </header>
+
+    <main id="content">
+        <section class="top top-events">
+            <img class="top-photo" src="img/photos/golden-peak.jpg" alt="">
+            <img class="cutout" src="img/riders/snowboarder-grab.webp" alt="Snowboarder grabbing the board in mid-air">
+            <h1>Winter 2027</h1>
+            <p class="lead">Ten competitions worth staying in for, from the first big jump in
+                Austria to the World Championships in March.</p>
+        </section>
+
+        <section class="sheet calendar">
+            <div class="calendar-head">
+                <div>
+                    <h2 class="section-heading">Main dates</h2>
+                    <p class="section-intro">Choose a sport to see only its competitions.</p>
+                </div>
+                <fieldset class="switch">
+                    <legend class="sr-only">Filter competitions by sport</legend>
+                    <label>
+                        <input class="sr-only" type="radio" name="show" id="show-all" checked>
+                        <span>All</span>
+                    </label>
+                    <label>
+                        <input class="sr-only" type="radio" name="show" id="show-board">
+                        <span>Snowboard</span>
+                    </label>
+                    <label>
+                        <input class="sr-only" type="radio" name="show" id="show-ski">
+                        <span>Freestyle ski</span>
+                    </label>
+                    <label>
+                        <input class="sr-only" type="radio" name="show" id="show-ice">
+                        <span>Ice climbing</span>
+                    </label>
+                </fieldset>
+            </div>
+            <ol>
+                <li class="event on-board on-ski">
+                    <time datetime="2027-01-07" class="event-date">7 to
+                        9<small>January</small></time>
+                    <div class="event-text">
+                        <h3 class="event-name">Big Air World Cup</h3>
+                        <p class="event-place">Kreischberg, Austria</p>
+                        <p class="event-desc">One jump, one trick and no time to be nervous. A
+                            classic stop, on the tour since the nineties.</p>
+                    </div>
+                    <ul class="tags">
+                        <li class="tag tag-board">Snowboard</li>
+                        <li class="tag tag-ski">Freestyle ski</li>
+                    </ul>
+                </li>
+                <li class="event on-board on-ski">
+                    <time datetime="2027-01-13" class="event-date">13 to
+                        16<small>January</small></time>
+                    <div class="event-text">
+                        <h3 class="event-name">Laax Open</h3>
+                        <p class="event-place">Laax, Switzerland</p>
+                        <p class="event-desc">The favourite of many riders. Slopestyle for both
+                            sports, and the snowboard halfpipe final at night on Saturday.</p>
+                    </div>
+                    <ul class="tags">
+                        <li class="tag tag-board">Snowboard</li>
+                        <li class="tag tag-ski">Freestyle ski</li>
+                    </ul>
+                </li>
+                <li class="event on-ice">
+                    <time datetime="2027-01-15" class="event-date">15 to
+                        17<small>January</small></time>
+                    <div class="event-text">
+                        <h3 class="event-name">Ice Climbing World Cup</h3>
+                        <p class="event-place">Cheongsong, South Korea</p>
+                        <p class="event-desc">The season opens with lead and speed in a small town
+                            that has promised to host the event until 2030.</p>
+                    </div>
+                    <ul class="tags">
+                        <li class="tag tag-ice">Ice climbing</li>
+                    </ul>
+                </li>
+                <li class="event on-board on-ski">
+                    <time datetime="2027-01-20" class="event-date">20 to
+                        22<small>January</small></time>
+                    <div class="event-text">
+                        <h3 class="event-name">Big Air World Cup</h3>
+                        <p class="event-place">Tignes, France</p>
+                        <p class="event-desc">The last World Cup before the riders fly to the United
+                            States.</p>
+                    </div>
+                    <ul class="tags">
+                        <li class="tag tag-board">Snowboard</li>
+                        <li class="tag tag-ski">Freestyle ski</li>
+                    </ul>
+                </li>
+                <li class="event on-ice">
+                    <time datetime="2027-01-29" class="event-date">29 to
+                        31<small>January</small></time>
+                    <div class="event-text">
+                        <h3 class="event-name">Ice Climbing World Championships</h3>
+                        <p class="event-place">Champagny-en-Vanoise, France</p>
+                        <p class="event-desc">It happens only every two years. The route goes up an
+                            ice tower in a village of the French Alps.</p>
+                    </div>
+                    <ul class="tags">
+                        <li class="tag tag-ice">Ice climbing</li>
+                    </ul>
+                </li>
+                <li class="event on-board on-ski">
+                    <time datetime="2027-01-29" class="event-date">29 to
+                        31<small>January</small></time>
+                    <div class="event-text">
+                        <h3 class="event-name">X Games</h3>
+                        <p class="event-place">Aspen, United States</p>
+                        <p class="event-desc">Three nights of big air, slopestyle and halfpipe. This
+                            year the athletes compete in clubs for the first time.</p>
+                    </div>
+                    <ul class="tags">
+                        <li class="tag tag-board">Snowboard</li>
+                        <li class="tag tag-ski">Freestyle ski</li>
+                    </ul>
+                </li>
+                <li class="event on-ice">
+                    <time datetime="2027-02-19" class="event-date">19 to
+                        21<small>February</small></time>
+                    <div class="event-text">
+                        <h3 class="event-name">Ice Climbing World Cup</h3>
+                        <p class="event-place">Calgary, Canada</p>
+                        <p class="event-desc">A new city on the calendar, close to some of the best
+                            natural ice in the world.</p>
+                    </div>
+                    <ul class="tags">
+                        <li class="tag tag-ice">Ice climbing</li>
+                    </ul>
+                </li>
+                <li class="event on-ice">
+                    <time datetime="2027-02-25" class="event-date">25 to
+                        27<small>February</small></time>
+                    <div class="event-text">
+                        <h3 class="event-name">Ice Climbing World Cup</h3>
+                        <p class="event-place">Edmonton, Canada</p>
+                        <p class="event-desc">The last round decides the overall winners. The youth
+                            championships are on the same days.</p>
+                    </div>
+                    <ul class="tags">
+                        <li class="tag tag-ice">Ice climbing</li>
+                    </ul>
+                </li>
+                <li class="event on-board">
+                    <time datetime="2027-03-06" class="event-date">6 to
+                        21<small>March</small></time>
+                    <div class="event-text">
+                        <h3 class="event-name">Snowboard World Championships</h3>
+                        <p class="event-place">Montafon, Austria</p>
+                        <p class="event-desc">The most important title of the year: halfpipe,
+                            slopestyle, big air, cross and parallel events.</p>
+                    </div>
+                    <ul class="tags">
+                        <li class="tag tag-board">Snowboard</li>
+                    </ul>
+                </li>
+                <li class="event on-ski">
+                    <time datetime="2027-03-06" class="event-date">6 to
+                        21<small>March</small></time>
+                    <div class="event-text">
+                        <h3 class="event-name">Freestyle and Freeski World Championships</h3>
+                        <p class="event-place">Montafon, Austria</p>
+                        <p class="event-desc">At the same time and in the same valley. The two
+                            sports share 31 medal events.</p>
+                    </div>
+                    <ul class="tags">
+                        <li class="tag tag-ski">Freestyle ski</li>
+                    </ul>
+                </li>
+            </ol>
+            <p class="note">Calendars can change because of the weather. Check with the organiser
+                before you buy a ticket or a flight.</p>
+        </section>
+
+        <section class="season">
+            <img class="season-photo" src="img/photos/sequence.jpg" alt="Five positions of the same snowboard jump, joined in one picture" loading="lazy">
+            <div class="season-text">
+                <h2 class="section-heading">How a season works</h2>
+                <div class="season-row">
+                    <article class="season-card">
+                        <h3 class="season-name">World Cup</h3>
+                        <p class="season-desc">Several stops in different countries. Each result
+                            gives points, and at the end the athlete with most points in each event wins
+                            the season. It rewards the ones who are good every week, not only one
+                            day.</p>
+                    </article>
+                    <article class="season-card">
+                        <h3 class="season-name">World Championships</h3>
+                        <p class="season-desc">One place, a few days and one gold medal for each
+                            event. They take place every two years, when there are no Olympic Games.
+                            What you did before does not count.</p>
+                    </article>
+                    <article class="season-card">
+                        <h3 class="season-name">X Games and the Olympics</h3>
+                        <p class="season-desc">The X Games choose a small group of riders and look
+                            for the biggest show. The Winter Olympics come every four years. The last
+                            ones were in Milano Cortina in 2026, and ice climbing is still waiting for
+                            its turn.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="athletes">
+            <div class="athletes-head">
+                <h2 class="section-heading">Athletes to follow</h2>
+                <p class="section-intro">Two for each sport. If you only have time for one name in
+                    each final, look for these.</p>
+            </div>
+            <div class="athlete-list">
+                <article class="athlete a-board">
+                    <img src="img/athletes/choi-gaon.jpg" alt="" loading="lazy" class="athlete-photo">
+                    <p class="athlete-top"><span>Snowboard</span><span>South Korea</span></p>
+                    <div>
+                        <h3 class="athlete-name">Choi Gaon</h3>
+                        <p class="athlete-desc">She won the Olympic halfpipe in 2026 at 17. She fell
+                            twice, stood up and scored 90.25 in her last chance, ahead of Chloe Kim, who
+                            had been her mentor.</p>
+                    </div>
+                </article>
+                <article class="athlete a-board">
+                    <img src="img/athletes/su-yiming.jpg" alt="" loading="lazy" class="athlete-photo">
+                    <p class="athlete-top"><span>Snowboard</span><span>China</span></p>
+                    <div>
+                        <h3 class="athlete-name">Su Yiming</h3>
+                        <p class="athlete-desc">He was a child actor before he was a champion.
+                            Olympic gold in big air in 2022 and in slopestyle in 2026, when he also won
+                            a bronze.</p>
+                    </div>
+                </article>
+                <article class="athlete a-ski">
+                    <img src="img/athletes/eileen-gu.jpg" alt="" loading="lazy" class="athlete-photo">
+                    <p class="athlete-top"><span>Freestyle ski</span><span>China</span></p>
+                    <div>
+                        <h3 class="athlete-name">Eileen Gu</h3>
+                        <p class="athlete-desc">Six Olympic medals in six finals, more than any
+                            other freestyle skier. In 2026 she was the only woman to compete in
+                            halfpipe, slopestyle and big air.</p>
+                    </div>
+                </article>
+                <article class="athlete a-ski">
+                    <img src="img/athletes/mathilde-gremaud.jpg" alt="" loading="lazy" class="athlete-photo">
+                    <p class="athlete-top"><span>Freestyle ski</span><span>Switzerland</span></p>
+                    <div>
+                        <h3 class="athlete-name">Mathilde Gremaud</h3>
+                        <p class="athlete-desc">Olympic slopestyle champion in 2022 and again in
+                            2026. She is calm at the start and very precise on the rails, where others
+                            lose points.</p>
+                    </div>
+                </article>
+                <article class="athlete a-ice">
+                    <img src="img/athletes/woonseon-shin.jpg" alt="" loading="lazy" class="athlete-photo">
+                    <p class="athlete-top"><span>Ice climbing</span><span>South Korea</span></p>
+                    <div>
+                        <h3 class="athlete-name">Woonseon Shin</h3>
+                        <p class="athlete-desc">Four world titles in lead: 2015, 2017, 2019 and
+                            2024. She climbs slowly, wastes nothing and is usually the last one to
+                            fall.</p>
+                    </div>
+                </article>
+                <article class="athlete a-ice">
+                    <img src="img/athletes/mohammad-reza-safdarian.jpg" alt="" loading="lazy" class="athlete-photo">
+                    <p class="athlete-top"><span>Ice climbing</span><span>Iran</span></p>
+                    <div>
+                        <h3 class="athlete-name">Mohammad Reza Safdarian</h3>
+                        <p class="athlete-desc">The world champion in speed, and also the World Tour
+                            winner in 2026. His races are over in seconds, so do not look at your
+                            phone.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="fame-link">
+            <h2 class="section-heading">And the ones who changed everything</h2>
+            <p class="lead">From the first crampons in 1908 to the last Olympic final: the people
+                and the moments that brought us here.</p>
+            <a class="btn btn-primary" href="hall-of-fame.html">Enter the Hall of Fame
+                <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <a class="logo" href="index.html" aria-label="Whiteout, home page">whiteout</a>
+                <p>Snowboard, freestyle ski and ice climbing, explained from Granada.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Explore</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="sports.html">Sports</a></li>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="hall-of-fame.html">Hall of Fame</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Your winter</h3>
+                <ul>
+                    <li><a href="sports.html#compare">Choose your sport</a></li>
+                    <li><a href="sports.html#gear">Gear</a></li>
+                    <li><a href="contact.html#first-day">Your first day</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Whiteout · Student project. Photos from Unsplash: they show the sports, not the
+                athletes named in the text.</p>
+            <a href="#content">Back to top <i class="fa-solid fa-arrow-up" aria-hidden="true"></i></a>
+        </div>
+    </footer>
+
+    <script src="js/collapse.js"></script>
+</body>
+</html>

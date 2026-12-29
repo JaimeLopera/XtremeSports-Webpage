@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Snowboard, freestyle ski and ice climbing: how each sport works, who leads it and where to watch it in 2027.">
+    <title>Whiteout: snowboard, freestyle ski and ice climbing</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="collapse.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+<body>
+    <a class="skip-link" href="#content">Skip to content</a>
+
+    <header>
+        <nav aria-label="Main navigation">
+            <a class="logo" href="index.html" aria-label="Whiteout, home page">whiteout</a>
+            <div class="main-nav">
+                <div class="collapse">
+                    <button class="nav-bar" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="main-menu">
+                        <span></span><span></span><span></span>
+                    </button>
+                </div>
+                <div class="menu-on" id="main-menu">
+                    <ul class="menu-on-nav">
+                        <li><a href="index.html" aria-current="page">Home</a></li>
+                        <li><a href="sports.html">Sports</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="hall-of-fame.html">Hall of Fame</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        <div id="progress" aria-hidden="true"></div>
+    </header>
+
+    <main id="content">
+        <section class="hero">
+            <img class="hero-photo hero-photo-board" src="img/photos/blue-ridge.jpg" alt="">
+            <img class="hero-photo hero-photo-ski" src="img/photos/rose-ridge.jpg" alt="">
+            <img class="hero-photo hero-photo-ice" src="img/photos/cold-wall.jpg" alt="">
+            <h1>
+                <span>Three sports.</span>
+                <span>One mountain.</span>
+                <span><em>No brakes.</em></span>
+            </h1>
+            <img class="rider rider-board cutout" src="img/riders/snowboarder.webp" alt="Snowboarder in a yellow jacket in mid-air">
+            <img class="rider rider-ski cutout" src="img/riders/skier.webp" alt="Freestyle skier with one arm up, grabbing the skis">
+            <img class="rider rider-ice cutout" src="img/riders/climber.webp" alt="Ice climber in a red jacket holding two ice axes">
+            <div class="hero-bottom">
+                <div class="hero-copy">
+                    <p class="lead">Your guide to snowboard, freestyle ski and ice climbing: how
+                        they work, who leads and where to watch.</p>
+                    <div class="hero-actions">
+                        <a class="btn btn-primary" href="sports.html">Explore the sports
+                            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                        <a class="btn btn-ghost" href="events.html">See 2027 dates
+                            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+                <fieldset class="switch">
+                    <legend class="sr-only">Choose a sport</legend>
+                    <label>
+                        <input class="sr-only" type="radio" name="pick" id="pick-board" checked>
+                        <span>Snowboard</span>
+                    </label>
+                    <label>
+                        <input class="sr-only" type="radio" name="pick" id="pick-ski">
+                        <span>Freestyle ski</span>
+                    </label>
+                    <label>
+                        <input class="sr-only" type="radio" name="pick" id="pick-ice">
+                        <span>Ice climbing</span>
+                    </label>
+                </fieldset>
+            </div>
+        </section>
+
+        <section class="sheet choose">
+            <div class="choose-head">
+                <h2 class="section-heading">Pick your way down. Or up.</h2>
+                <p class="section-intro">Two of these sports need a slope and a jump. The third one
+                    needs a frozen waterfall and a lot of patience. Start with the one that scares you a
+                    little.</p>
+            </div>
+            <div class="cards">
+                <a class="card card-board" href="sports.html#snowboard">
+                    <img class="cutout card-photo" src="img/riders/snowboarder-card.webp" alt="" loading="lazy">
+                    <h3 class="card-name">Snowboard</h3>
+                    <p class="card-desc">One board, both feet, sideways. Surfing's cousin, born in
+                        an American garage.</p>
+                </a>
+                <a class="card card-ski" href="sports.html#freestyle-ski">
+                    <img class="cutout card-photo" src="img/riders/skier-card.webp" alt="" loading="lazy">
+                    <h3 class="card-name">Freestyle ski</h3>
+                    <p class="card-desc">Take off forwards, land backwards. Bumps, ramps and
+                        somersaults on two skis.</p>
+                </a>
+                <a class="card card-ice" href="sports.html#ice-climbing">
+                    <img class="cutout card-photo" src="img/riders/climber-blue.webp" alt="" loading="lazy">
+                    <h3 class="card-name">Ice climbing</h3>
+                    <p class="card-desc">Two axes, two crampons, one wall that did not exist last
+                        month.</p>
+                </a>
+            </div>
+        </section>
+
+        <section class="slogan" aria-label="Slogan">
+            <p class="big">Winter won't <em>wait.</em></p>
+        </section>
+
+        <section class="sheet story">
+            <h2 class="section-heading">What makes a sport extreme?</h2>
+            <div class="story-row">
+                <div class="story-text">
+                    <p>It is not only the danger. In football the pitch is always the same size. On
+                        a mountain, the pitch changes every hour: the snow gets harder, the light goes
+                        flat, the ice melts and the wind moves you in the air.</p>
+                    <p>That is why our three sports have something in common. Riders and climbers
+                        spend much more time reading the mountain than doing the trick you see on
+                        television. They check the forecast, look at the landing, test the ice and, many
+                        times, decide to go home.</p>
+                    <p>There is also the time. A big air jump lasts about three seconds and a halfpipe
+                        run is over in half a minute. An ice climber can spend a whole morning on the
+                        same wall. But the feeling is the same: for that moment you cannot think about
+                        anything else, because the mountain does not stop to wait for you.</p>
+                    <p>They also share a way of learning. Nobody starts with a double backflip or a
+                        hundred-metre waterfall. You repeat a small move until it is boring, and only
+                        then you make it a little bigger.</p>
+                    <p>So extreme does not mean crazy. It means that a small mistake costs more than in
+                        other sports, and that is why the good ones prepare so much: helmet, partner,
+                        forecast and a plan to get out. The best athletes are not the ones with no fear.
+                        They are the ones who listen to it.</p>
+                    <a class="text-link" href="sports.html">Read how each sport works</a>
+                </div>
+                <figure class="figure">
+                    <div class="frame frame-tall">
+                        <img src="img/photos/yellow-climber.jpg" alt="Ice climber in a yellow jacket between the rock and a column of ice" loading="lazy">
+                    </div>
+                    <figcaption>An ice climber looks for the next hold between the rock and the
+                        ice.</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section class="photo-band">
+            <img src="img/photos/alhambra.jpg" alt="The Alhambra of Granada with the white peaks of Sierra Nevada behind" loading="lazy">
+            <div class="photo-band-text">
+                <h2 class="section-heading">Our mountain is closer than you think</h2>
+                <p class="lead">On a clear day you can see it from the city: white peaks behind the red
+                    walls of the Alhambra. Sierra Nevada is about 30 kilometres from Granada, so you can
+                    have breakfast at home and be on the snow before ten.</p>
+            </div>
+            <div class="photo-band-row">
+                <article class="band-item">
+                    <h3 class="band-name">The resort</h3>
+                    <p class="band-desc">Pradollano, the village at the bottom, is at 2,100 metres, and
+                        the lifts go up to 3,300, just under the Veleta. That is a drop of 1,200 metres
+                        and around 110 kilometres of slopes, in the most southern ski resort in
+                        Europe.</p>
+                </article>
+                <article class="band-item">
+                    <h3 class="band-name">The championships</h3>
+                    <p class="band-desc">The Alpine World Championships were planned for 1995, but there
+                        was no snow and they had to wait until 1996. In March 2017 the best snowboarders
+                        and freestyle skiers came for their own World Championships, with the Sulayr snow
+                        park in the middle of everything.</p>
+                </article>
+                <article class="band-item">
+                    <h3 class="band-name">For you</h3>
+                    <p class="band-desc">Beginners have the wide, quiet area of Borreguiles. Riders have
+                        the snow park. And on the north faces, when the winter is cold, there are ice
+                        routes for climbers with experience, always better with a local guide.</p>
+                </article>
+            </div>
+            <a class="btn btn-primary" href="contact.html">Plan your first day
+                <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </section>
+
+        <section class="sheet next">
+            <div class="frame next-photo">
+                <img src="img/photos/icefall.jpg" alt="Climber in red on a huge frozen waterfall" loading="lazy">
+            </div>
+            <div class="next-text">
+                <h2 class="section-heading">January starts on ice, March ends in the air</h2>
+                <p class="section-intro">The 2027 season has two big moments: the ice climbers fight
+                    for their world titles in the French Alps, and five weeks later the snowboarders and
+                    skiers do the same in Austria.</p>
+                <ul class="dates">
+                    <li>
+                        <time datetime="2027-01-13" class="date-day">13 to 16 Jan</time>
+                        <div><strong class="date-name">Laax Open</strong>Snowboard and freestyle ski
+                            in Laax, Switzerland</div>
+                    </li>
+                    <li>
+                        <time datetime="2027-01-29" class="date-day">29 to 31 Jan</time>
+                        <div><strong class="date-name">Ice Climbing World
+                            Championships</strong>Champagny-en-Vanoise, France</div>
+                    </li>
+                    <li>
+                        <time datetime="2027-03-06" class="date-day">6 to 21 Mar</time>
+                        <div><strong class="date-name">Snowboard and Freestyle World
+                            Championships</strong>Montafon, Austria</div>
+                    </li>
+                </ul>
+                <a class="btn btn-dark" href="events.html">See every date
+                    <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+            </div>
+        </section>
+
+        <section class="start">
+            <img class="start-photo" src="img/photos/sunset-rider.jpg" alt="Snowboarder looking at the mountains at sunset" loading="lazy">
+            <div class="start-text">
+                <h2 class="section-heading">Never tried any of them?</h2>
+                <p class="lead">Good, everybody starts there. Tell us which one you like and we will
+                    help you plan your first day: where to go, what to rent and what to leave for next
+                    year.</p>
+                <a class="btn btn-primary" href="contact.html">Ask a question
+                    <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <a class="logo" href="index.html" aria-label="Whiteout, home page">whiteout</a>
+                <p>Snowboard, freestyle ski and ice climbing, explained from Granada.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Explore</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="sports.html">Sports</a></li>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="hall-of-fame.html">Hall of Fame</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Your winter</h3>
+                <ul>
+                    <li><a href="sports.html#compare">Choose your sport</a></li>
+                    <li><a href="sports.html#gear">Gear</a></li>
+                    <li><a href="contact.html#first-day">Your first day</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Whiteout · Student project. Photos from Unsplash: they show the sports, not the
+                athletes named in the text.</p>
+            <a href="#content">Back to top <i class="fa-solid fa-arrow-up" aria-hidden="true"></i></a>
+        </div>
+    </footer>
+
+    <script src="js/collapse.js"></script>
+</body>
+</html>
