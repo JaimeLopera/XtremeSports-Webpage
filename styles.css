@@ -176,7 +176,7 @@ header {
 .site-footer {
     position: relative;
     z-index: 4;
-    padding: 90px var(--side-padding) 36px;
+    padding: 64px var(--side-padding) 32px;
     background: var(--night);
 
     a {
@@ -189,61 +189,37 @@ header {
 .footer-top,
 .footer-bottom {
     display: flex;
-    gap: 4vw;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px 40px;
 }
-.footer-brand {
-    flex: 2;
-    min-width: 0;
+.footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 36px;
+    list-style: none;
 
-    .logo {
-        display: block;
-        margin-bottom: 20px;
-        font-size: clamp(3rem, 5.6vw, 5.6rem);
-        line-height: 0.8;
-    }
-    p {
-        max-width: 30ch;
-        color: #c3cee0;
-    }
-}
-.footer-col {
-    flex: 1;
-    min-width: 0;
-
-    h3 {
-        margin-bottom: 14px;
-        font-size: 1.3rem;
-        line-height: 1;
-    }
     a {
         display: block;
-        padding: 7px 0;
-        color: #c3cee0;
+        padding: 10px 0;
+        font-size: 1.15rem;
+        font-weight: 600;
     }
 }
+.footer-up {
+    padding: 10px 0;
+    font-weight: 600;
+    white-space: nowrap;
+}
+.footer-logo {
+    display: block;
+    margin: 6vw 0 4vw;
+    font-size: calc((100vw - 2 * var(--side-padding)) * 0.265);
+    line-height: 0.8;
+}
 .footer-bottom {
-    align-items: baseline;
-    margin-top: 70px;
-    padding-top: 24px;
-    border-top: 1px solid var(--line-light);
+    flex-wrap: wrap;
     color: #a9b6cb;
-    font-size: 0.95rem;
-
-    .footer-copy {
-        flex: 2;
-    }
-    .footer-note {
-        flex: 2 1 4vw;
-    }
-    .footer-up {
-        flex: 1;
-        padding: 10px 0;
-        font-weight: 600;
-        color: var(--snow);
-    }
-    .footer-up:hover {
-        color: var(--sun);
-    }
 }
 
 /* ------------------------------------------------------- */
@@ -2000,17 +1976,6 @@ tbody tr:hover {
     .sport .cutout {
         max-height: 56vh;
     }
-    .footer-top {
-        flex-wrap: wrap;
-        gap: 46px 4vw;
-    }
-    .footer-top .footer-brand {
-        flex: 0 0 100%;
-    }
-    .footer-bottom .footer-copy,
-    .footer-bottom .footer-note {
-        flex: 1;
-    }
     .facts {
         flex-wrap: wrap;
         gap: 34px 6vw;
@@ -2130,6 +2095,18 @@ tbody tr:hover {
 }
 
 @media (max-width: 700px) {
+    .footer-top {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .footer-links {
+        gap: 4px 28px;
+    }
+    .footer-logo {
+        margin: 40px 0 32px;
+        font-size: calc((100vw - 2 * var(--side-padding)) * 0.245);
+    }
+
     :root {
         --radius: 26px;
     }
@@ -2166,15 +2143,6 @@ tbody tr:hover {
     }
     .plan .plan-time {
         flex: none;
-    }
-
-    .footer-top .footer-col {
-        flex: 0 0 calc(50% - 2vw);
-    }
-    .footer-bottom {
-        flex-direction: column;
-        gap: 10px;
-        margin-top: 50px;
     }
 
     .photo-band {
